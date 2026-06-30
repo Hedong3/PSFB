@@ -1,0 +1,23 @@
+name: connection_matrix
+description: 子系统接口文档（输入输出信号定义）
+
+subdirectories: []
+
+files:
+  - name: <Subsystem>_connections.md
+    description: 子系统接口规范文档
+    purpose: |
+      定义每个子系统的输入输出接口、信号类型、参数配置
+      AI 创建子系统前必须阅读此文档
+    required: false
+    template: docs/template/connection_matrix_template.md
+
+naming_patterns:
+  connection_doc: "<Subsystem>_connections.md"
+
+constraints:
+  - 必须包含输入输出接口表格
+  - 必须包含信号类型和维度
+  - 参数必须标注单位和默认值
+  - 元件列表必须包含端口句柄信息
+  - 必须包含拓扑结构图

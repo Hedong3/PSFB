@@ -1,0 +1,19 @@
+name: reference
+description: 参考知识（原理、典型电路、库元件用法）
+
+subdirectories: []
+
+files:
+  - name: <category>_<topic>.md
+    description: 参考文档
+    purpose: |
+      记录领域知识、原理说明、典型电路、库元件用法
+      作为 AI 执行任务时的参考依据
+    required: false
+
+naming_patterns:
+  reference_doc: "<category>_<topic>.md"
+
+constraints:
+  - 必须标注参考来源和可靠性等级
+  - 典型参数应给出数值范围

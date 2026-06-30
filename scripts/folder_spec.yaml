@@ -1,0 +1,28 @@
+name: scripts
+description: MATLAB 脚本和配置
+
+subdirectories: []
+
+files:
+  - name: config_<模块>.m
+    description: 参数配置脚本
+    purpose: |
+      定义仿真所需的参数（电感、电容、频率等）
+      参数应定义为可调变量
+    required: false
+
+  - name: run_<场景>.m
+    description: 仿真运行脚本
+    purpose: |
+      运行仿真并保存结果
+    required: false
+
+naming_patterns:
+  config: "config_*.m"
+  run_script: "run_*.m"
+  tool_script: "<verb>_<noun>.m"
+
+constraints:
+  - 使用 UTF-8 编码
+  - 使用 fullfile() 构建路径
+  - 参数应定义为可调变量（避免硬编码）

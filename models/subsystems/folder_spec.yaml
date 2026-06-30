@@ -1,0 +1,20 @@
+name: subsystems
+description: 可复用子模块
+
+subdirectories: []
+
+files:
+  - name: <SubsystemName>.slx
+    description: 子系统模块
+    purpose: |
+      实现特定功能的可复用模块
+      每个子系统有明确的输入输出接口
+    required: false
+
+naming_patterns:
+  subsystem: "*.slx"
+
+constraints:
+  - 文件名即为子系统名
+  - 应包含清晰的输入输出端口
+  - 物理连接使用 RConn/LConn

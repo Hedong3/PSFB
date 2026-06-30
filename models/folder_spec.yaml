@@ -1,0 +1,30 @@
+name: models
+description: 仿真模型文件
+
+subdirectories:
+  - name: subsystems
+    description: 可复用子模块
+
+files:
+  - name: top_level_<功能>.slx
+    description: 顶层集成模型
+    purpose: |
+      集成所有子系统，创建完整的仿真模型
+      包含必要的观测模块（Scope, To Workspace）
+    required: false
+
+  - name: test_<被测模块>.slx
+    description: 测试模型
+    purpose: |
+      独立测试某个子系统的功能
+    required: false
+
+naming_patterns:
+  top_level: "top_level_*.slx"
+  subsystem: "*.slx"
+  test_model: "test_*.slx"
+
+constraints:
+  - 子系统文件应为 subsystem 类型（非 block diagram）
+  - 顶层模型应包含所有必要的观测模块
+  - 使用 Subsystem Reference 块引用外部 subsystem 文件

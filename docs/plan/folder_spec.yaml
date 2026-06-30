@@ -1,0 +1,40 @@
+name: plan
+description: 规划文件（任务卡片、进度、发现）
+
+subdirectories: []
+
+files:
+  - name: task_plan.md
+    description: 任务卡片和待办清单
+    purpose: |
+      定义项目的任务卡片，每个任务包含目标、依赖、验证标准
+      AI 根据此文件执行任务并更新状态
+    required: true
+    template: docs/template/task_plan_template.md
+
+  - name: progress.md
+    description: 执行记录和变更日志
+    purpose: |
+      记录任务执行情况、遇到的问题、技术决策
+      AI 完成每个任务后更新此文件
+    required: true
+    template: docs/template/progress_template.md
+
+  - name: findings.md
+    description: 研究发现和已知问题
+    purpose: |
+      记录研究过程中的发现、问题解决方案、经验教训
+    required: true
+    template: docs/template/findings_template.md
+
+naming_patterns:
+  task_plan: "task_plan.md"
+  progress: "progress.md"
+  findings: "findings.md"
+
+constraints:
+  - task_plan.md 必须定义所有任务卡片
+  - 涉及物理建模/连线的 Task，reads 必须包含 docs/reference/api_operations_guide.md
+  - 涉及元件选型的 Task，reads 必须包含 docs/reference/component_properties_guide.md
+  - progress.md 每个会话结束后更新
+  - findings.md 记录重要发现

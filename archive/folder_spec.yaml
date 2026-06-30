@@ -1,0 +1,30 @@
+name: archive
+description: 旧版本备份
+
+subdirectories:
+  - name: test_files
+    description: 测试文件备份
+  - name: old_versions
+    description: 旧版本模型备份
+
+files:
+  - name: README.md
+    description: 归档说明
+    purpose: |
+      说明归档目录的内容和用途
+    required: true
+    template: docs/template/archive_readme_template.md
+
+  - name: <filename>_v<N>_<date>.slx
+    description: 旧版本模型备份
+    purpose: |
+      保存模型的旧版本
+      便于回溯和恢复
+    required: false
+
+naming_patterns:
+  backup: "<filename>_v<N>_<date>.<ext>"
+
+constraints:
+  - 不删除任何文件，只移动到 archive
+  - 保持文件原名，便于识别

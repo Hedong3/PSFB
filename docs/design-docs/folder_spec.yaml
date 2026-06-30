@@ -1,0 +1,21 @@
+name: design-docs
+description: 项目架构设计、方案设计文档
+
+subdirectories: []
+
+files:
+  - name: <YYYY-MM-DD>-<topic>-design.md
+    description: 设计文档
+    purpose: |
+      记录项目的架构设计、方案设计、技术决策
+      每个设计文档对应一个独立的主题
+    required: false
+    template: docs/template/design_doc_template.md
+
+naming_patterns:
+  design_doc: "YYYY-MM-DD-<topic>-design.md"
+
+constraints:
+  - 文件名以日期开头，便于排序
+  - 必须包含状态字段（草案/已批准/已实现）
+  - 必须包含 YAML front-matter

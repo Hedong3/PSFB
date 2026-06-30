@@ -1,0 +1,19 @@
+name: tests
+description: 单元测试和验证脚本
+
+subdirectories: []
+
+files:
+  - name: test_<被测模块>.m
+    description: 单元测试脚本
+    purpose: |
+      测试某个模块的功能正确性
+      使用 MATLAB unit test framework
+    required: false
+
+naming_patterns:
+  test_script: "test_*.m"
+
+constraints:
+  - 使用 MATLAB unit test framework
+  - 测试函数以 test_ 开头

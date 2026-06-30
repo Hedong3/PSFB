@@ -1,0 +1,65 @@
+name: template
+description: 模板文件
+
+subdirectories: []
+
+files:
+  - name: folder_spec_template.yaml
+    description: folder_spec.yaml 的模板
+    purpose: |
+      所有 folder_spec.yaml 文件的模板定义
+    required: true
+    template: docs/template/folder_spec_template.yaml
+
+  - name: task_plan_template.md
+    description: 任务卡片模板
+    required: true
+    template: docs/template/task_plan_template.md
+
+  - name: progress_template.md
+    description: 执行记录模板
+    required: true
+    template: docs/template/progress_template.md
+
+  - name: findings_template.md
+    description: 研究发现模板
+    required: true
+    template: docs/template/findings_template.md
+
+  - name: connection_matrix_template.md
+    description: 接口文档模板
+    required: true
+    template: docs/template/connection_matrix_template.md
+
+  - name: design_doc_template.md
+    description: 设计文档模板
+    required: true
+    template: docs/template/design_doc_template.md
+
+  - name: folder_structure_template.md
+    description: 文件夹结构说明模板
+    required: true
+    template: docs/template/folder_structure_template.md
+
+  - name: simulation_log_template.md
+    description: 仿真日志模板
+    required: true
+    template: docs/template/simulation_log_template.md
+
+  - name: archive_readme_template.md
+    description: 归档目录说明模板
+    required: true
+    template: docs/template/archive_readme_template.md
+
+  - name: subprojects_readme_template.md
+    description: 子项目目录说明模板
+    required: true
+    template: docs/template/subprojects_readme_template.md
+
+naming_patterns:
+  template_file: "<filename>_template"
+
+constraints:
+  - 模板文件用于供 AI 参考，生成实际项目文件
+  - 所有模板文件必须存在于 docs/template/ 目录
+  - 模板文件名以 _template 结尾以区分实际文件

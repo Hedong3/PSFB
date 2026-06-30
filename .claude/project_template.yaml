@@ -1,0 +1,48 @@
+name: simulation-project-template
+version: 1.0.3
+description: 仿真项目通用模板
+
+directories:
+  - name: .claude
+    description: AI Agent 配置和主模板
+    required: true
+  - name: docs
+    description: 设计文档和规划文件
+    required: true
+  - name: models
+    description: 仿真模型文件
+    required: true
+  - name: scripts
+    description: 脚本和配置
+    required: true
+  - name: tests
+    description: 测试脚本
+    required: true
+  - name: workspace
+    description: 仿真输出和数据
+    required: true
+  - name: archive
+    description: 旧版本备份
+    required: true
+  - name: subprojects
+    description: 子项目目录
+    required: false
+
+naming:
+  model_prefix: top_level_
+  subsystem_prefix: ""
+  config_prefix: config_
+  test_prefix: test_
+  run_script_prefix: run_
+
+templates:
+  folder_spec: docs/template/folder_spec_template.yaml
+  task_plan: docs/template/task_plan_template.md
+  progress: docs/template/progress_template.md
+  findings: docs/template/findings_template.md
+  connection_matrix: docs/template/connection_matrix_template.md
+  design_doc: docs/template/design_doc_template.md
+  folder_structure: docs/template/folder_structure_template.md
+  simulation_log: docs/template/simulation_log_template.md
+  archive_readme: docs/template/archive_readme_template.md
+  subprojects_readme: docs/template/subprojects_readme_template.md

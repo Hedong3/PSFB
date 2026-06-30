@@ -1,0 +1,20 @@
+name: subprojects
+description: 子项目目录
+
+subdirectories: []
+
+files:
+  - name: README.md
+    description: 子项目说明
+    purpose: |
+      说明子项目的用途和结构
+    required: true
+    template: docs/template/subprojects_readme_template.md
+
+naming_patterns:
+  readme: "README.md"
+
+constraints:
+  - 默认存在但为空
+  - 引入子项目后，子项目内部结构与父项目一致
+  - 通过 docs/projects_index.md 被父项目引用

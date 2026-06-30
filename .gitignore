@@ -1,0 +1,12 @@
+# MATLAB / Simulink generated files
+slprj/
+**/slprj/
+*.slxc
+*.asv
+
+# Simulation result binaries
+workspace/*.mat
+
+# OS/editor noise
+Thumbs.db
+.DS_Store

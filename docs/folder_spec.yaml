@@ -1,0 +1,41 @@
+name: docs
+description: 设计文档、接口文档、参考文档、计划文档、模板文件
+
+subdirectories:
+  - name: design-docs
+    description: 项目架构设计、方案设计文档
+  - name: connection_matrix
+    description: 子系统接口文档（输入输出信号定义）
+  - name: reference
+    description: 参考知识（原理、典型电路、库元件用法）
+  - name: plan
+    description: 规划文件（任务卡片、进度、发现）
+  - name: template
+    description: 模板文件
+
+files:
+  - name: folder_structure.md
+    description: 项目文件夹结构说明文档
+    purpose: |
+      说明项目各目录的用途和规范
+      AI 和人类开发者阅读此文件了解项目整体结构
+    required: true
+    template: docs/template/folder_structure_template.md
+
+  - name: simulink_design_conventions.md
+    description: Simulink 建模规范
+    purpose: |
+      定义 Simulink 建模时的命名规范、端口类型、信号类型等
+      创建任何 Simulink 模型前必须阅读此文档
+    required: false
+
+naming_patterns:
+  design_doc: "YYYY-MM-DD-<topic>-design.md"
+  connection_doc: "<Subsystem>_connections.md"
+  reference_doc: "<category>_<topic>.md"
+  plan_file: "<plan_type>.md"
+
+constraints:
+  - 所有 .md 文件使用 UTF-8 编码
+  - 设计文档必须包含 YAML front-matter
+  - 接口文档必须包含输入输出接口定义

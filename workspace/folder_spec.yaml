@@ -1,0 +1,22 @@
+name: workspace
+description: 仿真输出和数据
+
+subdirectories: []
+
+files:
+  - name: simulation_log.md
+    description: 仿真日志索引
+    purpose: |
+      索引所有仿真结果文件
+      记录仿真时间、参数、结论
+    required: true
+    template: docs/template/simulation_log_template.md
+
+naming_patterns:
+  results: "<model>_results_<yyyymmdd_HHMMSS>.mat"
+  waveform: "<model>_<signal>_<date>.png"
+  log: "simulation_log.md"
+
+constraints:
+  - 仿真结果按时间组织
+  - 每次仿真后更新 simulation_log.md
